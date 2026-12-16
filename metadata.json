@@ -1,0 +1,8 @@
+{
+  "name": "ProfematesJMJ — Clases Particulares de Matemáticas Online",
+  "description": "Clases particulares de Matemáticas online para ESO y Bachillerato con 13 años de experiencia docente. Atención personalizada y primera clase gratuita.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
